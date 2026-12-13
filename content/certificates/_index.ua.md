@@ -2,6 +2,10 @@
 title: "Сертифікати"
 layout: "single"
 certificates:
+    - pdf: calculus.pdf
+      preview: calculus.jpg
+      text: Вступ до математичного аналізу. Університет Сіднея (11.2026)
+
     - pdf: cyber-fund.pdf
       preview: cyber-fund.jpg
       text: Основи кібербезпеки (06.2025)

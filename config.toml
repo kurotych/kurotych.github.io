@@ -44,11 +44,6 @@ enabled = true
       Title = "Welcome"
       Content = "To my personal site. Here you can find information about me and my professional activity in software engineering."
     [[languages.en.menu.main]]
-      name = "About Me"
-      identifier = "about"
-      url = "/about/"
-      weight = 1
-    [[languages.en.menu.main]]
       name = "Certificates"
       identifier = "certificates"
       url = "/certificates/"
@@ -66,11 +61,6 @@ enabled = true
     [languages.ua.params.homeInfoParams]
       Title = "Ласкаво просимо"
       Content = "На мій персональний сайт. Тут ви можете знайти інформацію про мене та мою професійну діяльність у сфері програмної інженерії."
-    [[languages.ua.menu.main]]
-      name = "Про мене"
-      identifier = "about"
-      url = "/ua/about/"
-      weight = 2
     [[languages.ua.menu.main]]
       name = "Сертифікати"
       identifier = "certificates"

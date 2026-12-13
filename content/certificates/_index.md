@@ -2,6 +2,10 @@
 title: "Certificates"
 layout: "single"
 certificates:
+    - pdf: calculus.pdf
+      preview: calculus.jpg
+      text: Introduction to Calculus. The University of Sydney (11.2026)
+
     - pdf: cyber-fund.pdf
       preview: cyber-fund.jpg
       text: Cybersecurity Fundamentals (06.2025)
