@@ -237,6 +237,8 @@ $T_1(t) = e^{-t}$
 
 **Відповідь:** $\boxed{u(x,t) = e^{-t}\sin x}$
 
+![Графік u(x,t) = e^{-t} sin x](/images/pde/heat_chart.svg)
+
 ---
 
 © 2026 Анатолій Куротич. Матеріал поширюється за ліцензією [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.uk).
