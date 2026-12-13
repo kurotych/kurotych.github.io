@@ -72,3 +72,9 @@ enabled = true
       url = "/ua/courses/"
       weight = 1
 
+
+[markup.goldmark.extensions.passthrough]
+enable = true
+  [markup.goldmark.extensions.passthrough.delimiters]
+  block = [['\[', '\]'], ['$$', '$$']]
+  inline = [['\(', '\)'], ['$', '$']]
